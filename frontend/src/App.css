@@ -1,0 +1,172 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #f0f0f5;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.canvas-settings {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.canvas-settings label {
+  font-weight: bold;
+}
+.canvas-settings input {
+  width: 80px;
+  padding: 4px 6px;
+  margin-left: 6px;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+.toolbar button {
+  padding: 8px 12px;
+  font-weight: bold;
+  cursor: pointer;
+  border: 1px solid #0077cc;
+  border-radius: 4px;
+  background: #0077cc;
+  color: white;
+  transition: background 0.3s ease;
+}
+.toolbar button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.toolbar button:not(:disabled):hover {
+  background: #005fa3;
+}
+
+.workspace {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+.canvas-board {
+  border: 2px solid #0077cc;
+  cursor: pointer;
+}
+.element-controls {
+  min-width: 250px;
+  background: white;
+  border-radius: 6px;
+  padding: 15px;
+  box-shadow: 0 0 6px rgb(0 0 0 / 0.1);
+}
+.element-controls h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+.element-controls label {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.element-controls input[type="number"],
+.element-controls input[type="text"],
+.element-controls input[type="color"] {
+  width: 140px;
+  padding: 4px 6px;
+}
+.element-controls button {
+  background: #cc3300;
+  border: none;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 4px;
+  margin-bottom: 10px;
+}
+.element-controls button:hover {
+  background: #aa2900;
+}
+.image-uploader {
+  text-align: center;
+  margin-bottom: 10px;
+}
+.error {
+  color: red;
+  font-weight: bold;
+  margin-top: 5px;
+}
+.alert {
+  max-width: 400px;
+  margin: 15px auto;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+}
+.alert-info {
+  background: #e7f3fe;
+  color: #31708f;
+  border: 1px solid #bce8f1;
+}
+.alert-error {
+  background: #fdecea;
+  color: #a94442;
+  border: 1px solid #f5c6cb;
+}
